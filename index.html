@@ -1,0 +1,2324 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Réponses attendues pour l'évaluation du Titre Professionnel Développeur Web et Web Mobile. Guide complet des 30 questions d'évaluation.">
+    <meta name="keywords" content="DWWM, Développeur Web, Titre Professionnel, Réponses, Évaluation, CCP1, CCP2, HTML5, CSS3, JavaScript, PHP, PDO">
+    <meta name="robots" content="index, follow">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="language" content="French">
+    <meta name="copyright" content="2024 MODE 83 - Centre de Formation">
+    <meta name="author" content="MODE 83 - Centre de Formation">
+    <meta name="theme-color" content="#2563eb">
+    <link rel="icon" href="favicon.png" type="image/x-icon">
+    <title>Questions 31-33 - CCP2 - DWWM 2025</title>
+    
+    <!-- Bootstrap 5.3.0 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Prism.js pour la coloration syntaxique -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet">
+    
+    <style>
+        /* ========================================
+           VARIABLES CSS
+        ======================================== */
+        :root {
+            --primary-blue: #2563eb;
+            --primary-blue-dark: #1e40af;
+            --primary-blue-light: #3b82f6;
+            --success-green: #10b981;
+            --success-green-light: #34d399;
+            --warning-yellow: #f59e0b;
+            --error-red: #ef4444;
+            --text-dark: #1f2937;
+            --text-gray: #6b7280;
+            --bg-light: #f9fafb;
+            --bg-white: #ffffff;
+            --border-light: #e5e7eb;
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            --accent-purple: #8b5cf6;
+            --accent-orange: #f97316;
+            --accent-cyan: #06b6d4;
+        }
+        
+        /* ========================================
+           RESET & BASE
+        ======================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 2rem 1rem;
+            color: var(--text-dark);
+            position: relative;
+        }
+        
+        /* Animation de fond avec des particules */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><circle cx="100" cy="100" r="2" fill="rgba(255,255,255,0.3)"/><circle cx="300" cy="200" r="1.5" fill="rgba(255,255,255,0.2)"/><circle cx="500" cy="150" r="2.5" fill="rgba(255,255,255,0.25)"/><circle cx="700" cy="300" r="1" fill="rgba(255,255,255,0.15)"/><circle cx="900" cy="100" r="2" fill="rgba(255,255,255,0.2)"/><circle cx="1100" cy="250" r="1.5" fill="rgba(255,255,255,0.3)"/><circle cx="200" cy="400" r="2" fill="rgba(255,255,255,0.25)"/><circle cx="400" cy="500" r="1.5" fill="rgba(255,255,255,0.2)"/><circle cx="600" cy="450" r="2.5" fill="rgba(255,255,255,0.3)"/><circle cx="800" cy="550" r="1" fill="rgba(255,255,255,0.15)"/><circle cx="1000" cy="600" r="2" fill="rgba(255,255,255,0.2)"/><circle cx="150" cy="700" r="1.5" fill="rgba(255,255,255,0.25)"/></svg>');
+            pointer-events: none;
+            z-index: 0;
+            animation: float 20s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        /* ========================================
+           CONTAINER PRINCIPAL
+        ======================================== */
+        .main-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .content-wrapper {
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 24px;
+            box-shadow: var(--shadow-xl), 0 0 50px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+        
+        /* ========================================
+           HEADER
+        ======================================== */
+        .header {
+            background: linear-gradient(135deg, #2563eb 0%, #8b5cf6 100%);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: pulse 3s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+        }
+        
+        .header-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            letter-spacing: -0.5px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+            font-weight: 400;
+            margin-bottom: 0.5rem;
+        }
+        
+        .header .badge-container {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 1.5rem;
+        }
+        
+        .header .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.6rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .header .badge:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+        
+        /* ========================================
+           NAVIGATION TABS
+        ======================================== */
+        .nav-tabs-custom {
+            background: #f8f9fa;
+            padding: 1.5rem 2rem 0 2rem;
+            border-bottom: 2px solid var(--border-light);
+        }
+        
+        .nav-tabs-custom .nav-link {
+            color: var(--text-gray);
+            font-weight: 600;
+            padding: 1rem 1.5rem;
+            border: none;
+            border-radius: 12px 12px 0 0;
+            transition: all 0.3s ease;
+            position: relative;
+            background: transparent;
+        }
+        
+        .nav-tabs-custom .nav-link:hover {
+            color: var(--primary-blue);
+            background: rgba(37, 99, 235, 0.05);
+        }
+        
+        .nav-tabs-custom .nav-link.active {
+            color: var(--primary-blue);
+            background: white;
+            border-bottom: 3px solid var(--primary-blue);
+        }
+        
+        .nav-tabs-custom .nav-link i {
+            margin-right: 0.5rem;
+        }
+        
+        /* ========================================
+           QUESTION CARDS
+        ======================================== */
+        .question-section {
+            padding: 2.5rem 2rem;
+            border-bottom: 1px solid var(--border-light);
+        }
+        
+        .question-section:last-child {
+            border-bottom: none;
+        }
+        
+        .question-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(139, 92, 246, 0.05) 100%);
+            border-radius: 16px;
+            border-left: 4px solid var(--primary-blue);
+        }
+        
+        .question-number {
+            min-width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--accent-purple) 100%);
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 800;
+            border-radius: 12px;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .question-content h3 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+        }
+        
+        .question-content p {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+        }
+        
+        /* ========================================
+           CODE BLOCKS
+        ======================================== */
+        .code-example {
+            margin: 1.5rem 0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .code-header {
+            background: #1e293b;
+            color: white;
+            padding: 0.75rem 1.25rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .code-header i {
+            margin-right: 0.5rem;
+        }
+        
+        .code-copy-btn {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        
+        .code-copy-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+        
+        pre[class*="language-"] {
+            margin: 0;
+            border-radius: 0;
+            max-height: 400px;
+            overflow: auto;
+        }
+        
+        /* ========================================
+           RESPONSE AREA
+        ======================================== */
+        .response-container {
+            background: white;
+            border: 2px solid var(--border-light);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            transition: all 0.3s ease;
+        }
+        
+        .response-container:focus-within {
+            border-color: var(--primary-blue);
+            box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+        }
+        
+        .response-label {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+            font-size: 1rem;
+        }
+        
+        .response-label i {
+            color: var(--primary-blue);
+        }
+        
+        .response-textarea {
+            width: 100%;
+            min-height: 150px;
+            padding: 1rem;
+            border: 2px solid var(--border-light);
+            border-radius: 10px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            resize: vertical;
+            transition: all 0.2s ease;
+            background: var(--bg-light);
+        }
+        
+        .response-textarea:focus {
+            outline: none;
+            border-color: var(--primary-blue);
+            background: white;
+        }
+        
+        .response-stats {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 0.75rem;
+            font-size: 0.85rem;
+            color: var(--text-gray);
+        }
+        
+        .char-count {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .validation-btn {
+            background: linear-gradient(135deg, var(--success-green) 0%, var(--success-green-light) 100%);
+            color: white;
+            border: none;
+            padding: 0.5rem 1.2rem;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .validation-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        /* ========================================
+           KEY POINTS
+        ======================================== */
+        .key-points {
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.05) 0%, rgba(6, 182, 212, 0.05) 100%);
+            border-left: 4px solid var(--success-green);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        
+        .key-points-title {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+        }
+        
+        .key-points-title i {
+            color: var(--success-green);
+            font-size: 1.2rem;
+        }
+        
+        .key-points ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .key-points li {
+            padding: 0.75rem 0;
+            padding-left: 2rem;
+            position: relative;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+        
+        .key-points li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--success-green);
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+        
+        /* ========================================
+           WARNING BOXES
+        ======================================== */
+        .warning-box {
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.05) 0%, rgba(239, 68, 68, 0.05) 100%);
+            border-left: 4px solid var(--warning-yellow);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        
+        .warning-title {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+        }
+        
+        .warning-title i {
+            color: var(--warning-yellow);
+            font-size: 1.2rem;
+        }
+        
+        .warning-box ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .warning-box li {
+            padding: 0.75rem 0;
+            padding-left: 2rem;
+            position: relative;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+        
+        .warning-box li::before {
+            content: '⚠';
+            position: absolute;
+            left: 0;
+            color: var(--warning-yellow);
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+        
+        /* ========================================
+           INFO BOXES
+        ======================================== */
+        .info-box {
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(6, 182, 212, 0.05) 100%);
+            border-left: 4px solid var(--primary-blue);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        
+        .info-title {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+        }
+        
+        .info-title i {
+            color: var(--primary-blue);
+            font-size: 1.2rem;
+        }
+        
+        /* ========================================
+           VALIDATION RESULTS
+        ======================================== */
+        .validation-result {
+            margin-top: 1rem;
+            padding: 1rem;
+            border-radius: 10px;
+            display: none;
+            animation: slideIn 0.3s ease;
+        }
+        
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .validation-result.success {
+            background: rgba(16, 185, 129, 0.1);
+            border: 2px solid var(--success-green);
+        }
+        
+        .validation-result.partial {
+            background: rgba(245, 158, 11, 0.1);
+            border: 2px solid var(--warning-yellow);
+        }
+        
+        .validation-result.incomplete {
+            background: rgba(239, 68, 68, 0.1);
+            border: 2px solid var(--error-red);
+        }
+        
+        .validation-score {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .score-circle {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 800;
+        }
+        
+        .validation-result.success .score-circle {
+            background: var(--success-green);
+            color: white;
+        }
+        
+        .validation-result.partial .score-circle {
+            background: var(--warning-yellow);
+            color: white;
+        }
+        
+        .validation-result.incomplete .score-circle {
+            background: var(--error-red);
+            color: white;
+        }
+        
+        .score-details h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin: 0 0 0.25rem 0;
+        }
+        
+        .score-details p {
+            font-size: 0.9rem;
+            margin: 0;
+            color: var(--text-gray);
+        }
+        
+        .missing-keywords {
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(0, 0, 0, 0.1);
+        }
+        
+        .missing-keywords h5 {
+            font-size: 0.95rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+        }
+        
+        .keyword-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.7);
+            padding: 0.3rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin: 0.25rem;
+            border: 1px solid rgba(0, 0, 0, 0.1);
+        }
+        
+        /* ========================================
+           FOOTER
+        ======================================== */
+        .footer {
+            background: #f8f9fa;
+            padding: 2rem;
+            text-align: center;
+            border-top: 1px solid var(--border-light);
+        }
+        
+        .footer-actions {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 1.5rem;
+        }
+        
+        .btn-action {
+            padding: 0.875rem 2rem;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .btn-primary-action {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--accent-purple) 100%);
+            color: white;
+        }
+        
+        .btn-primary-action:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .btn-secondary-action {
+            background: white;
+            color: var(--text-dark);
+            border: 2px solid var(--border-light);
+        }
+        
+        .btn-secondary-action:hover {
+            border-color: var(--primary-blue);
+            color: var(--primary-blue);
+            transform: translateY(-2px);
+        }
+        
+        .footer-info {
+            font-size: 0.85rem;
+            color: var(--text-gray);
+            line-height: 1.6;
+        }
+        
+        .footer-info strong {
+            color: var(--text-dark);
+        }
+        
+        /* ========================================
+           PROGRESS BAR
+        ======================================== */
+        .progress-section {
+            padding: 2rem;
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(139, 92, 246, 0.05) 100%);
+        }
+        
+        .progress-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        
+        .progress-header h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+        
+        .progress-percentage {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary-blue);
+        }
+        
+        .progress-custom {
+            height: 20px;
+            border-radius: 10px;
+            background: rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .progress-bar-custom {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary-blue) 0%, var(--accent-purple) 100%);
+            border-radius: 10px;
+            transition: width 0.5s ease;
+            box-shadow: 0 2px 4px rgba(37, 99, 235, 0.3);
+        }
+        
+        .progress-details {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 0.75rem;
+            font-size: 0.85rem;
+            color: var(--text-gray);
+        }
+        
+        /* ========================================
+           RESPONSIVE
+        ======================================== */
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem 0.5rem;
+            }
+            
+            .header h1 {
+                font-size: 1.75rem;
+            }
+            
+            .header p {
+                font-size: 0.95rem;
+            }
+            
+            .question-section {
+                padding: 1.5rem 1rem;
+            }
+            
+            .question-header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .question-number {
+                align-self: flex-start;
+            }
+            
+            .nav-tabs-custom {
+                padding: 1rem;
+            }
+            
+            .footer-actions {
+                flex-direction: column;
+            }
+            
+            .btn-action {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+        
+        /* ========================================
+           ANIMATIONS
+        ======================================== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .question-section {
+            animation: fadeInUp 0.6s ease;
+        }
+        
+        .question-section:nth-child(2) {
+            animation-delay: 0.1s;
+        }
+        
+        .question-section:nth-child(3) {
+            animation-delay: 0.2s;
+        }
+        
+        /* ========================================
+           PRINT STYLES
+        ======================================== */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .header,
+            .footer-actions,
+            .validation-btn,
+            .code-copy-btn {
+                display: none;
+            }
+            
+            .content-wrapper {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="content-wrapper">
+            <!-- HEADER -->
+            <div class="header">
+                <div class="header-content">
+                    <h1><i class="fas fa-shield-alt"></i> Sécurité & authentification PHP</h1>
+                    <p>Questions 31 à 33 - CCP2 : Concevoir et développer une application sécurisée</p>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem; opacity: 0.9;">Titre professionnel Développeur Web et Web Mobile - Session 2025</p>
+                    <div class="badge-container">
+                        <span class="badge">
+                            <i class="fas fa-code"></i>
+                            PHP PDO
+                        </span>
+                        <span class="badge">
+                            <i class="fas fa-lock"></i>
+                            Sécurité
+                        </span>
+                        <span class="badge">
+                            <i class="fas fa-user-shield"></i>
+                            Authentification
+                        </span>
+                        <span class="badge">
+                            <i class="fas fa-database"></i>
+                            Configuration
+                        </span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- NAVIGATION TABS -->
+            <div class="nav-tabs-custom">
+                <ul class="nav nav-tabs" id="myTab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="q31-tab" data-bs-toggle="tab" data-bs-target="#q31" type="button" role="tab">
+                            <i class="fas fa-key"></i> Q31 - Hachage
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="q32-tab" data-bs-toggle="tab" data-bs-target="#q32" type="button" role="tab">
+                            <i class="fas fa-user-lock"></i> Q32 - Authentification
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="q33-tab" data-bs-toggle="tab" data-bs-target="#q33" type="button" role="tab">
+                            <i class="fas fa-cog"></i> Q33 - Configuration
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="progress-tab" data-bs-toggle="tab" data-bs-target="#progress" type="button" role="tab">
+                            <i class="fas fa-chart-line"></i> Progression
+                        </button>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- TAB CONTENT -->
+            <div class="tab-content" id="myTabContent">
+                <!-- QUESTION 31 -->
+                <div class="tab-pane fade show active" id="q31" role="tabpanel">
+                    <div class="question-section">
+                        <div class="question-header">
+                            <div class="question-number">31</div>
+                            <div class="question-content">
+                                <h3>Qu'est-ce que le hachage de mots de passe ?</h3>
+                                <p>Expliquez le concept de hachage, son importance en sécurité et l'utilisation des fonctions PHP <code>password_hash()</code> et <code>password_verify()</code></p>
+                            </div>
+                        </div>
+                        
+                        <!-- Exemple de code -->
+                        <div class="code-example">
+                            <div class="code-header">
+                                <span><i class="fab fa-php"></i> Exemple d'implémentation PHP</span>
+                                <button class="code-copy-btn" onclick="copyCode('code31')">
+                                    <i class="fas fa-copy"></i> Copier
+                                </button>
+                            </div>
+                            <pre><code id="code31" class="language-php">&lt;?php
+// ========================================
+// HACHAGE D'UN MOT DE PASSE
+// ========================================
+
+// Lors de l'inscription d'un utilisateur
+$password = $_POST['password']; // "MonMotDePasse123!"
+
+// Hachage avec password_hash() - utilise bcrypt par défaut
+$hashedPassword = password_hash($password, PASSWORD_DEFAULT);
+
+// Résultat : $2y$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy
+// Ce hash est sécurisé et unique à chaque fois grâce au "salt" automatique
+
+// Stockage en base de données
+$stmt = $pdo->prepare("INSERT INTO users (email, password) VALUES (?, ?)");
+$stmt->execute([$email, $hashedPassword]);
+
+// ========================================
+// VÉRIFICATION D'UN MOT DE PASSE
+// ========================================
+
+// Lors de la connexion
+$email = $_POST['email'];
+$password = $_POST['password'];
+
+// Récupération du hash depuis la base
+$stmt = $pdo->prepare("SELECT id, email, password FROM users WHERE email = ?");
+$stmt->execute([$email]);
+$user = $stmt->fetch();
+
+if ($user) {
+    // Vérification avec password_verify()
+    if (password_verify($password, $user['password'])) {
+        // ✅ Mot de passe correct
+        $_SESSION['user_id'] = $user['id'];
+        $_SESSION['email'] = $user['email'];
+        header("Location: dashboard.php");
+    } else {
+        // ❌ Mot de passe incorrect
+        $error = "Email ou mot de passe incorrect";
+    }
+} else {
+    $error = "Email ou mot de passe incorrect";
+}
+
+// ========================================
+// REHASHAGE AUTOMATIQUE (optionnel)
+// ========================================
+
+// Si l'algorithme a été mis à jour
+if (password_verify($password, $user['password'])) {
+    // Vérifier si un rehashage est nécessaire
+    if (password_needs_rehash($user['password'], PASSWORD_DEFAULT)) {
+        $newHash = password_hash($password, PASSWORD_DEFAULT);
+        $stmt = $pdo->prepare("UPDATE users SET password = ? WHERE id = ?");
+        $stmt->execute([$newHash, $user['id']]);
+    }
+}
+?&gt;</code></pre>
+                        </div>
+                        
+                        <!-- Points clés attendus -->
+                        <div class="key-points">
+                            <div class="key-points-title">
+                                <i class="fas fa-check-circle"></i>
+                                Points clés à mentionner dans votre réponse
+                            </div>
+                            <ul>
+                                <li><strong>Définition du hachage :</strong> Transformation irréversible d'un mot de passe en une chaîne de caractères fixe (hash)</li>
+                                <li><strong>Différence hash vs encryption :</strong> Le hachage est à sens unique, impossible de retrouver le mot de passe original</li>
+                                <li><strong>password_hash() :</strong> Génère automatiquement un hash sécurisé avec un "salt" aléatoire (bcrypt par défaut)</li>
+                                <li><strong>password_verify() :</strong> Compare un mot de passe en clair avec un hash de manière sécurisée</li>
+                                <li><strong>Algorithme recommandé :</strong> PASSWORD_DEFAULT (bcrypt actuellement, évolutif)</li>
+                                <li><strong>Salt automatique :</strong> Chaque hash est unique même pour des mots de passe identiques</li>
+                                <li><strong>Coût de calcul :</strong> Ralentit volontairement les attaques par force brute</li>
+                                <li><strong>Ne JAMAIS stocker en clair :</strong> Ni en base de données, ni dans des fichiers de log</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Zone de réponse -->
+                        <div class="response-container">
+                            <div class="response-label">
+                                <i class="fas fa-pencil-alt"></i>
+                                Votre réponse détaillée
+                            </div>
+                            <textarea 
+                                class="response-textarea" 
+                                id="response31"
+                                placeholder="Expliquez ici le concept de hachage de mots de passe, son importance en sécurité, et l'utilisation des fonctions password_hash() et password_verify() en PHP...&#10;&#10;Incluez dans votre réponse :&#10;- La définition et le principe du hachage&#10;- Pourquoi on ne peut pas décrypter un hash&#10;- Le rôle du salt&#10;- Les fonctions PHP et leurs paramètres&#10;- Les bonnes pratiques de sécurité"
+                                oninput="updateCharCount(this, 'count31')"
+                            ></textarea>
+                            <div class="response-stats">
+                                <div class="char-count">
+                                    <i class="fas fa-align-left"></i>
+                                    <span id="count31">0</span> caractères
+                                </div>
+                                <button class="validation-btn" onclick="validateResponse(31)">
+                                    <i class="fas fa-check-circle"></i>
+                                    Valider ma réponse
+                                </button>
+                            </div>
+                            <div class="validation-result" id="result31"></div>
+                        </div>
+                        
+                        <!-- Informations complémentaires -->
+                        <div class="info-box">
+                            <div class="info-title">
+                                <i class="fas fa-info-circle"></i>
+                                Informations complémentaires
+                            </div>
+                            <p><strong>Algorithmes disponibles :</strong></p>
+                            <ul style="margin-top: 0.5rem;">
+                                <li><code>PASSWORD_DEFAULT</code> : Bcrypt (recommandé, évolutif)</li>
+                                <li><code>PASSWORD_BCRYPT</code> : Bcrypt explicite</li>
+                                <li><code>PASSWORD_ARGON2I</code> : Argon2i (PHP 7.2+)</li>
+                                <li><code>PASSWORD_ARGON2ID</code> : Argon2id (PHP 7.3+, plus résistant)</li>
+                            </ul>
+                            <p style="margin-top: 1rem;"><strong>Longueur du hash :</strong> Utilisez VARCHAR(255) en base de données pour stocker les hashs de façon pérenne.</p>
+                        </div>
+                        
+                        <!-- Avertissements -->
+                        <div class="warning-box">
+                            <div class="warning-title">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                Erreurs courantes à éviter
+                            </div>
+                            <ul>
+                                <li><strong>Ne JAMAIS utiliser MD5 ou SHA1</strong> pour les mots de passe (trop rapides, vulnérables)</li>
+                                <li><strong>Ne pas créer son propre système de hachage</strong> - utilisez les fonctions natives PHP</li>
+                                <li><strong>Ne pas stocker le salt séparément</strong> - password_hash() l'intègre automatiquement dans le hash</li>
+                                <li><strong>Ne pas comparer les hashs avec ==</strong> - utilisez toujours password_verify()</li>
+                                <li><strong>Ne pas envoyer le mot de passe par email</strong> - même temporaire ou de réinitialisation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- QUESTION 32 -->
+                <div class="tab-pane fade" id="q32" role="tabpanel">
+                    <div class="question-section">
+                        <div class="question-header">
+                            <div class="question-number">32</div>
+                            <div class="question-content">
+                                <h3>Comment implémentez-vous un système d'authentification sécurisé ?</h3>
+                                <p>Décrivez les étapes complètes pour créer un système d'authentification robuste avec PHP, incluant inscription, connexion, sessions et sécurité</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Exemple de code -->
+                        <div class="code-example">
+                            <div class="code-header">
+                                <span><i class="fab fa-php"></i> Système complet d'authentification</span>
+                                <button class="code-copy-btn" onclick="copyCode('code32')">
+                                    <i class="fas fa-copy"></i> Copier
+                                </button>
+                            </div>
+                            <pre><code id="code32" class="language-php">&lt;?php
+// ========================================
+// 1. CONFIGURATION DE SESSION SÉCURISÉE
+// ========================================
+
+// À placer au début de l'application (config.php ou init.php)
+ini_set('session.cookie_httponly', 1);    // Protection XSS
+ini_set('session.use_only_cookies', 1);   // Pas d'ID dans URL
+ini_set('session.cookie_secure', 1);      // HTTPS uniquement (production)
+ini_set('session.cookie_samesite', 'Lax'); // Protection CSRF
+
+session_start();
+
+// Régénération de l'ID de session après connexion (protection fixation)
+if (isset($_SESSION['LOGGED_IN']) && !isset($_SESSION['REGENERATED'])) {
+    session_regenerate_id(true);
+    $_SESSION['REGENERATED'] = true;
+}
+
+// ========================================
+// 2. INSCRIPTION (register.php)
+// ========================================
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    // Récupération et validation des données
+    $email = filter_var($_POST['email'], FILTER_VALIDATE_EMAIL);
+    $password = $_POST['password'];
+    $passwordConfirm = $_POST['password_confirm'];
+    
+    $errors = [];
+    
+    // Validation de l'email
+    if (!$email) {
+        $errors[] = "Email invalide";
+    }
+    
+    // Validation du mot de passe
+    if (strlen($password) < 12) {
+        $errors[] = "Le mot de passe doit contenir au moins 12 caractères";
+    }
+    
+    if (!preg_match('/[A-Z]/', $password)) {
+        $errors[] = "Le mot de passe doit contenir au moins une majuscule";
+    }
+    
+    if (!preg_match('/[a-z]/', $password)) {
+        $errors[] = "Le mot de passe doit contenir au moins une minuscule";
+    }
+    
+    if (!preg_match('/[0-9]/', $password)) {
+        $errors[] = "Le mot de passe doit contenir au moins un chiffre";
+    }
+    
+    if (!preg_match('/[^A-Za-z0-9]/', $password)) {
+        $errors[] = "Le mot de passe doit contenir au moins un caractère spécial";
+    }
+    
+    if ($password !== $passwordConfirm) {
+        $errors[] = "Les mots de passe ne correspondent pas";
+    }
+    
+    // Vérification que l'email n'existe pas déjà
+    if (empty($errors)) {
+        $stmt = $pdo->prepare("SELECT id FROM users WHERE email = ?");
+        $stmt->execute([$email]);
+        if ($stmt->fetch()) {
+            $errors[] = "Cet email est déjà utilisé";
+        }
+    }
+    
+    // Création du compte si pas d'erreurs
+    if (empty($errors)) {
+        $hashedPassword = password_hash($password, PASSWORD_DEFAULT);
+        
+        try {
+            $stmt = $pdo->prepare("
+                INSERT INTO users (email, password, created_at) 
+                VALUES (?, ?, NOW())
+            ");
+            $stmt->execute([$email, $hashedPassword]);
+            
+            // Connexion automatique après inscription
+            $userId = $pdo->lastInsertId();
+            $_SESSION['user_id'] = $userId;
+            $_SESSION['email'] = $email;
+            $_SESSION['LOGGED_IN'] = true;
+            
+            // Log de sécurité
+            logSecurityEvent('user_registered', $userId);
+            
+            header("Location: dashboard.php");
+            exit;
+        } catch (PDOException $e) {
+            $errors[] = "Erreur lors de la création du compte";
+            logSecurityEvent('registration_failed', null, $e->getMessage());
+        }
+    }
+}
+
+// ========================================
+// 3. CONNEXION (login.php)
+// ========================================
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $email = filter_var($_POST['email'], FILTER_VALIDATE_EMAIL);
+    $password = $_POST['password'];
+    
+    // Protection contre les attaques par force brute
+    $maxAttempts = 5;
+    $lockoutTime = 900; // 15 minutes
+    
+    // Vérifier le nombre de tentatives
+    $stmt = $pdo->prepare("
+        SELECT COUNT(*) as attempts, MAX(attempted_at) as last_attempt 
+        FROM login_attempts 
+        WHERE email = ? AND attempted_at > DATE_SUB(NOW(), INTERVAL ? SECOND)
+    ");
+    $stmt->execute([$email, $lockoutTime]);
+    $attempt_data = $stmt->fetch();
+    
+    if ($attempt_data['attempts'] >= $maxAttempts) {
+        $error = "Trop de tentatives. Compte verrouillé pour 15 minutes.";
+        logSecurityEvent('account_locked', null, $email);
+    } else {
+        // Récupération de l'utilisateur
+        $stmt = $pdo->prepare("SELECT id, email, password FROM users WHERE email = ?");
+        $stmt->execute([$email]);
+        $user = $stmt->fetch();
+        
+        if ($user && password_verify($password, $user['password'])) {
+            // ✅ Authentification réussie
+            
+            // Nettoyage des tentatives échouées
+            $stmt = $pdo->prepare("DELETE FROM login_attempts WHERE email = ?");
+            $stmt->execute([$email]);
+            
+            // Régénération de l'ID de session (anti-fixation)
+            session_regenerate_id(true);
+            
+            // Définition des variables de session
+            $_SESSION['user_id'] = $user['id'];
+            $_SESSION['email'] = $user['email'];
+            $_SESSION['LOGGED_IN'] = true;
+            $_SESSION['last_activity'] = time();
+            $_SESSION['user_ip'] = $_SERVER['REMOTE_ADDR'];
+            $_SESSION['user_agent'] = $_SERVER['HTTP_USER_AGENT'];
+            
+            // Mise à jour de la dernière connexion
+            $stmt = $pdo->prepare("UPDATE users SET last_login = NOW() WHERE id = ?");
+            $stmt->execute([$user['id']]);
+            
+            // Log de sécurité
+            logSecurityEvent('user_login', $user['id']);
+            
+            // Redirection
+            header("Location: dashboard.php");
+            exit;
+        } else {
+            // ❌ Authentification échouée
+            
+            // Enregistrement de la tentative échouée
+            $stmt = $pdo->prepare("
+                INSERT INTO login_attempts (email, ip_address, attempted_at) 
+                VALUES (?, ?, NOW())
+            ");
+            $stmt->execute([$email, $_SERVER['REMOTE_ADDR']]);
+            
+            // Log de sécurité
+            logSecurityEvent('login_failed', null, $email);
+            
+            // Message d'erreur générique (ne pas révéler si c'est l'email ou le mdp)
+            $error = "Email ou mot de passe incorrect";
+        }
+    }
+}
+
+// ========================================
+// 4. VÉRIFICATION D'AUTHENTIFICATION (middleware)
+// ========================================
+
+function requireAuth() {
+    if (!isset($_SESSION['LOGGED_IN']) || $_SESSION['LOGGED_IN'] !== true) {
+        header("Location: login.php");
+        exit;
+    }
+    
+    // Vérification du timeout de session (30 minutes d'inactivité)
+    $timeout = 1800; // 30 minutes
+    if (isset($_SESSION['last_activity']) && (time() - $_SESSION['last_activity']) > $timeout) {
+        session_unset();
+        session_destroy();
+        header("Location: login.php?timeout=1");
+        exit;
+    }
+    
+    // Vérification de l'IP et User-Agent (anti session hijacking)
+    if (isset($_SESSION['user_ip']) && $_SESSION['user_ip'] !== $_SERVER['REMOTE_ADDR']) {
+        logSecurityEvent('session_hijacking_attempt', $_SESSION['user_id']);
+        session_unset();
+        session_destroy();
+        header("Location: login.php?security=1");
+        exit;
+    }
+    
+    // Mise à jour du timestamp d'activité
+    $_SESSION['last_activity'] = time();
+}
+
+// Utilisation dans les pages protégées
+requireAuth();
+
+// ========================================
+// 5. DÉCONNEXION (logout.php)
+// ========================================
+
+if (isset($_SESSION['user_id'])) {
+    logSecurityEvent('user_logout', $_SESSION['user_id']);
+}
+
+// Suppression de toutes les variables de session
+$_SESSION = array();
+
+// Destruction du cookie de session
+if (isset($_COOKIE[session_name()])) {
+    setcookie(session_name(), '', time() - 3600, '/');
+}
+
+// Destruction de la session
+session_destroy();
+
+header("Location: login.php");
+exit;
+
+// ========================================
+// 6. FONCTION DE LOG DE SÉCURITÉ
+// ========================================
+
+function logSecurityEvent($event_type, $user_id = null, $details = '') {
+    global $pdo;
+    
+    $stmt = $pdo->prepare("
+        INSERT INTO security_logs (event_type, user_id, ip_address, user_agent, details, created_at) 
+        VALUES (?, ?, ?, ?, ?, NOW())
+    ");
+    
+    $stmt->execute([
+        $event_type,
+        $user_id,
+        $_SERVER['REMOTE_ADDR'] ?? 'unknown',
+        $_SERVER['HTTP_USER_AGENT'] ?? 'unknown',
+        $details
+    ]);
+}
+?&gt;</code></pre>
+                        </div>
+                        
+                        <!-- Points clés attendus -->
+                        <div class="key-points">
+                            <div class="key-points-title">
+                                <i class="fas fa-check-circle"></i>
+                                Points clés à mentionner dans votre réponse
+                            </div>
+                            <ul>
+                                <li><strong>Configuration des sessions :</strong> Paramètres de sécurité (httponly, secure, samesite)</li>
+                                <li><strong>Validation stricte des entrées :</strong> Email (FILTER_VALIDATE_EMAIL), mot de passe robuste (12+ caractères, complexité)</li>
+                                <li><strong>Hachage des mots de passe :</strong> password_hash() à l'inscription, password_verify() à la connexion</li>
+                                <li><strong>Protection anti-brute force :</strong> Limitation des tentatives, verrouillage temporaire du compte</li>
+                                <li><strong>Régénération de l'ID de session :</strong> Après connexion réussie (anti session fixation)</li>
+                                <li><strong>Timeout de session :</strong> Déconnexion automatique après inactivité (30 min recommandé)</li>
+                                <li><strong>Vérification de l'IP/User-Agent :</strong> Détection de vol de session (session hijacking)</li>
+                                <li><strong>Logs de sécurité :</strong> Traçabilité des connexions, tentatives échouées, événements suspects</li>
+                                <li><strong>Messages d'erreur génériques :</strong> Ne pas révéler si c'est l'email ou le mot de passe qui est incorrect</li>
+                                <li><strong>HTTPS obligatoire :</strong> En production pour protéger les données en transit</li>
+                                <li><strong>Protection CSRF :</strong> Token CSRF pour les formulaires sensibles</li>
+                                <li><strong>Déconnexion sécurisée :</strong> Destruction complète de la session et du cookie</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Zone de réponse -->
+                        <div class="response-container">
+                            <div class="response-label">
+                                <i class="fas fa-pencil-alt"></i>
+                                Votre réponse détaillée
+                            </div>
+                            <textarea 
+                                class="response-textarea" 
+                                id="response32"
+                                placeholder="Décrivez ici les étapes complètes pour implémenter un système d'authentification sécurisé en PHP...&#10;&#10;Incluez dans votre réponse :&#10;- La configuration sécurisée des sessions&#10;- Le processus d'inscription avec validation&#10;- Le processus de connexion avec vérifications&#10;- Les protections contre les attaques (brute force, fixation, hijacking)&#10;- La gestion du timeout et de la déconnexion&#10;- Les logs de sécurité&#10;- L'architecture des tables en base de données"
+                                oninput="updateCharCount(this, 'count32')"
+                            ></textarea>
+                            <div class="response-stats">
+                                <div class="char-count">
+                                    <i class="fas fa-align-left"></i>
+                                    <span id="count32">0</span> caractères
+                                </div>
+                                <button class="validation-btn" onclick="validateResponse(32)">
+                                    <i class="fas fa-check-circle"></i>
+                                    Valider ma réponse
+                                </button>
+                            </div>
+                            <div class="validation-result" id="result32"></div>
+                        </div>
+                        
+                        <!-- Structure de base de données -->
+                        <div class="info-box">
+                            <div class="info-title">
+                                <i class="fas fa-database"></i>
+                                Structure de base de données recommandée
+                            </div>
+                            <div class="code-example" style="margin-top: 1rem;">
+                                <div class="code-header">
+                                    <span><i class="fas fa-table"></i> Tables SQL</span>
+                                    <button class="code-copy-btn" onclick="copyCode('codedb32')">
+                                        <i class="fas fa-copy"></i> Copier
+                                    </button>
+                                </div>
+                                <pre><code id="codedb32" class="language-sql">-- Table des utilisateurs
+CREATE TABLE users (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    email VARCHAR(255) UNIQUE NOT NULL,
+    password VARCHAR(255) NOT NULL,
+    created_at DATETIME NOT NULL,
+    last_login DATETIME,
+    is_active BOOLEAN DEFAULT 1,
+    INDEX idx_email (email)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Table des tentatives de connexion
+CREATE TABLE login_attempts (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    email VARCHAR(255) NOT NULL,
+    ip_address VARCHAR(45) NOT NULL,
+    attempted_at DATETIME NOT NULL,
+    INDEX idx_email_time (email, attempted_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Table des logs de sécurité
+CREATE TABLE security_logs (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    event_type VARCHAR(50) NOT NULL,
+    user_id INT,
+    ip_address VARCHAR(45) NOT NULL,
+    user_agent VARCHAR(255),
+    details TEXT,
+    created_at DATETIME NOT NULL,
+    FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+    INDEX idx_event_date (event_type, created_at),
+    INDEX idx_user (user_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;</code></pre>
+                            </div>
+                        </div>
+                        
+                        <!-- Avertissements -->
+                        <div class="warning-box">
+                            <div class="warning-title">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                Vulnérabilités courantes à éviter
+                            </div>
+                            <ul>
+                                <li><strong>Session fixation :</strong> Ne pas régénérer l'ID de session après connexion</li>
+                                <li><strong>Session hijacking :</strong> Ne pas vérifier l'IP et le User-Agent lors des requêtes</li>
+                                <li><strong>Brute force :</strong> Pas de limitation du nombre de tentatives de connexion</li>
+                                <li><strong>Injection SQL :</strong> Ne pas utiliser de requêtes préparées (PDO avec bindParam/execute)</li>
+                                <li><strong>XSS :</strong> Ne pas échapper les données affichées (htmlspecialchars)</li>
+                                <li><strong>CSRF :</strong> Pas de token pour les actions sensibles (modification de profil, suppression...)</li>
+                                <li><strong>Messages d'erreur verbeux :</strong> Révéler si l'email existe ou non lors de la connexion</li>
+                                <li><strong>Pas de HTTPS :</strong> Transmettre les mots de passe en clair sur le réseau</li>
+                                <li><strong>Cookies non sécurisés :</strong> Paramètres httponly, secure, samesite non définis</li>
+                                <li><strong>Pas de timeout :</strong> Sessions qui ne expirent jamais</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- QUESTION 33 -->
+                <div class="tab-pane fade" id="q33" role="tabpanel">
+                    <div class="question-section">
+                        <div class="question-header">
+                            <div class="question-number">33</div>
+                            <div class="question-content">
+                                <h3>Quelles sont les bonnes pratiques pour gérer les fichiers de configuration sensibles ?</h3>
+                                <p>Expliquez comment stocker et protéger les informations sensibles (identifiants BDD, clés API, secrets) dans une application PHP</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Exemple de code -->
+                        <div class="code-example">
+                            <div class="code-header">
+                                <span><i class="fas fa-cog"></i> Gestion sécurisée de la configuration</span>
+                                <button class="code-copy-btn" onclick="copyCode('code33')">
+                                    <i class="fas fa-copy"></i> Copier
+                                </button>
+                            </div>
+                            <pre><code id="code33" class="language-php">&lt;?php
+// ========================================
+// MÉTHODE 1 : FICHIER .ENV (RECOMMANDÉ)
+// ========================================
+
+// Fichier : .env (HORS du dossier web public, JAMAIS versionné)
+// Emplacement : /var/www/mon-projet/.env (PAS dans /public_html)
+/*
+DB_HOST=localhost
+DB_NAME=ma_base
+DB_USER=mon_user
+DB_PASS=MonMotDeP@sse123!
+DB_CHARSET=utf8mb4
+
+API_KEY=sk_live_123abc456def789ghi
+API_SECRET=whsec_abcdefghijklmnop123456
+
+SESSION_SECRET=z8Kf9mN2pQ7rT4vW6xY1bC3eH5jL0nM
+JWT_SECRET=aA1bB2cC3dD4eE5fF6gG7hH8iI9jJ0kK
+
+MAIL_HOST=smtp.example.com
+MAIL_PORT=587
+MAIL_USER=noreply@example.com
+MAIL_PASS=MotDePasseEmail123!
+
+ENV=production
+DEBUG=false
+*/
+
+// Fichier : config.php (lit le fichier .env)
+// ========================================
+
+class Config {
+    private static $config = [];
+    
+    /**
+     * Charge les variables d'environnement depuis le fichier .env
+     */
+    public static function load() {
+        // Chemin vers le fichier .env (un niveau au-dessus du web root)
+        $envFile = __DIR__ . '/../.env';
+        
+        if (!file_exists($envFile)) {
+            throw new Exception("Fichier .env introuvable : $envFile");
+        }
+        
+        // Lecture du fichier ligne par ligne
+        $lines = file($envFile, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
+        
+        foreach ($lines as $line) {
+            // Ignorer les commentaires
+            if (strpos(trim($line), '#') === 0) {
+                continue;
+            }
+            
+            // Parser la ligne (format : KEY=value)
+            list($key, $value) = explode('=', $line, 2);
+            $key = trim($key);
+            $value = trim($value);
+            
+            // Stocker en mémoire
+            self::$config[$key] = $value;
+            
+            // Optionnel : définir comme variable d'environnement système
+            putenv("$key=$value");
+            $_ENV[$key] = $value;
+        }
+    }
+    
+    /**
+     * Récupère une valeur de configuration
+     */
+    public static function get($key, $default = null) {
+        return self::$config[$key] ?? $default;
+    }
+    
+    /**
+     * Récupère toute la configuration (pour debug uniquement)
+     */
+    public static function all() {
+        return self::$config;
+    }
+}
+
+// Chargement au démarrage de l'application
+Config::load();
+
+// Utilisation dans le code
+$host = Config::get('DB_HOST');
+$dbname = Config::get('DB_NAME');
+$user = Config::get('DB_USER');
+$pass = Config::get('DB_PASS');
+$charset = Config::get('DB_CHARSET');
+
+$dsn = "mysql:host=$host;dbname=$dbname;charset=$charset";
+$pdo = new PDO($dsn, $user, $pass, [
+    PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+    PDO::ATTR_EMULATE_PREPARES => false,
+]);
+
+// ========================================
+// MÉTHODE 2 : VARIABLES D'ENVIRONNEMENT SYSTÈME
+// ========================================
+
+// Configuration sur le serveur (Apache .htaccess ou php-fpm pool)
+/*
+# Dans .htaccess (Apache)
+SetEnv DB_HOST "localhost"
+SetEnv DB_NAME "ma_base"
+SetEnv DB_USER "mon_user"
+SetEnv DB_PASS "MonMotDeP@sse123!"
+
+# Dans /etc/php/8.2/fpm/pool.d/www.conf (PHP-FPM)
+env[DB_HOST] = localhost
+env[DB_NAME] = ma_base
+env[DB_USER] = mon_user
+env[DB_PASS] = MonMotDeP@sse123!
+*/
+
+// Récupération dans le code PHP
+$host = getenv('DB_HOST');
+$dbname = getenv('DB_NAME');
+$user = getenv('DB_USER');
+$pass = getenv('DB_PASS');
+
+// Ou via $_ENV
+$host = $_ENV['DB_HOST'];
+
+// ========================================
+// MÉTHODE 3 : FICHIER PHP HORS WEB ROOT
+// ========================================
+
+// Fichier : /var/www/config/database.php (HORS de public_html)
+// ========================================
+return [
+    'database' => [
+        'host' => 'localhost',
+        'name' => 'ma_base',
+        'user' => 'mon_user',
+        'pass' => 'MonMotDeP@sse123!',
+        'charset' => 'utf8mb4'
+    ],
+    'api' => [
+        'key' => 'sk_live_123abc456def789ghi',
+        'secret' => 'whsec_abcdefghijklmnop123456'
+    ],
+    'session' => [
+        'secret' => 'z8Kf9mN2pQ7rT4vW6xY1bC3eH5jL0nM',
+        'lifetime' => 1800
+    ]
+];
+
+// Chargement dans l'application
+$config = require __DIR__ . '/../../config/database.php';
+$pdo = new PDO(
+    "mysql:host={$config['database']['host']};dbname={$config['database']['name']}",
+    $config['database']['user'],
+    $config['database']['pass']
+);
+
+// ========================================
+// PROTECTION DU FICHIER .ENV AVEC .HTACCESS
+// ========================================
+
+// Fichier : .htaccess (à la racine du projet)
+/*
+# Bloquer l'accès au fichier .env
+<Files .env>
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Bloquer l'accès aux fichiers de configuration
+<FilesMatch "^\.env|config\.php|database\.php">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+*/
+
+// ========================================
+// GITIGNORE OBLIGATOIRE
+// ========================================
+
+// Fichier : .gitignore
+/*
+# Fichiers de configuration sensibles
+.env
+.env.local
+.env.production
+
+# Fichiers de configuration
+/config/database.php
+/config/secrets.php
+
+# Logs
+/logs/*.log
+
+# Cache
+/cache/*
+/tmp/*
+
+# Dépendances
+/vendor/
+composer.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+*/
+
+// ========================================
+// FICHIER D'EXEMPLE POUR LE DÉPÔT GIT
+// ========================================
+
+// Fichier : .env.example (versionné dans Git)
+/*
+# Configuration de la base de données
+DB_HOST=localhost
+DB_NAME=nom_base
+DB_USER=utilisateur
+DB_PASS=mot_de_passe
+DB_CHARSET=utf8mb4
+
+# Clés API
+API_KEY=votre_clé_api
+API_SECRET=votre_secret_api
+
+# Configuration de session
+SESSION_SECRET=clé_secrète_session
+JWT_SECRET=clé_secrète_jwt
+
+# Configuration email
+MAIL_HOST=smtp.example.com
+MAIL_PORT=587
+MAIL_USER=votre@email.com
+MAIL_PASS=mot_de_passe_email
+
+# Environnement
+ENV=development
+DEBUG=true
+*/
+
+// ========================================
+// VALIDATION ET SÉCURISATION
+// ========================================
+
+class SecureConfig {
+    /**
+     * Valide que toutes les variables requises sont présentes
+     */
+    public static function validate() {
+        $required = [
+            'DB_HOST', 'DB_NAME', 'DB_USER', 'DB_PASS',
+            'SESSION_SECRET', 'ENV'
+        ];
+        
+        $missing = [];
+        foreach ($required as $key) {
+            if (!Config::get($key)) {
+                $missing[] = $key;
+            }
+        }
+        
+        if (!empty($missing)) {
+            throw new Exception(
+                "Variables d'environnement manquantes : " . 
+                implode(', ', $missing)
+            );
+        }
+    }
+    
+    /**
+     * Détecte les valeurs par défaut dangereuses
+     */
+    public static function checkDefaults() {
+        $dangerousDefaults = [
+            'DB_USER' => ['root', 'admin', 'user'],
+            'DB_PASS' => ['password', '123456', 'admin', ''],
+            'SESSION_SECRET' => ['secret', 'changeme', '']
+        ];
+        
+        foreach ($dangerousDefaults as $key => $defaults) {
+            $value = Config::get($key);
+            if (in_array($value, $defaults)) {
+                trigger_error(
+                    "SÉCURITÉ : $key utilise une valeur par défaut dangereuse !",
+                    E_USER_WARNING
+                );
+            }
+        }
+    }
+    
+    /**
+     * Vérifie la complexité des secrets
+     */
+    public static function checkSecretStrength($secret, $minLength = 32) {
+        if (strlen($secret) < $minLength) {
+            return false;
+        }
+        
+        // Vérifier la présence de différents types de caractères
+        $hasUpper = preg_match('/[A-Z]/', $secret);
+        $hasLower = preg_match('/[a-z]/', $secret);
+        $hasNumber = preg_match('/[0-9]/', $secret);
+        $hasSpecial = preg_match('/[^A-Za-z0-9]/', $secret);
+        
+        return ($hasUpper && $hasLower && $hasNumber && $hasSpecial);
+    }
+}
+
+// Validation au démarrage
+SecureConfig::validate();
+SecureConfig::checkDefaults();
+
+// ========================================
+// GÉNÉRATION DE SECRETS SÉCURISÉS
+// ========================================
+
+function generateSecret($length = 64) {
+    return bin2hex(random_bytes($length / 2));
+}
+
+// Exemple d'utilisation pour générer des secrets forts
+// SESSION_SECRET=$(php -r "echo bin2hex(random_bytes(32));")
+?&gt;</code></pre>
+                        </div>
+                        
+                        <!-- Points clés attendus -->
+                        <div class="key-points">
+                            <div class="key-points-title">
+                                <i class="fas fa-check-circle"></i>
+                                Points clés à mentionner dans votre réponse
+                            </div>
+                            <ul>
+                                <li><strong>Fichier .env hors du web root :</strong> Jamais dans le dossier public (public_html, www, public)</li>
+                                <li><strong>Exclusion du contrôle de version :</strong> Ajouter .env au .gitignore (ne JAMAIS versionner les secrets)</li>
+                                <li><strong>Fichier .env.example :</strong> Versionner un modèle avec des valeurs factices pour la documentation</li>
+                                <li><strong>Variables d'environnement :</strong> Utiliser getenv() ou $_ENV pour récupérer les valeurs</li>
+                                <li><strong>Protection Apache/Nginx :</strong> Bloquer l'accès HTTP aux fichiers .env via .htaccess ou configuration serveur</li>
+                                <li><strong>Validation au démarrage :</strong> Vérifier la présence de toutes les variables requises</li>
+                                <li><strong>Secrets forts :</strong> Utiliser random_bytes() ou openssl_random_pseudo_bytes() (64+ caractères)</li>
+                                <li><strong>Séparation des environnements :</strong> .env.local (dev), .env.production (prod), .env.test (tests)</li>
+                                <li><strong>Permissions fichiers :</strong> chmod 600 sur .env (lecture seule pour le propriétaire)</li>
+                                <li><strong>Rotation des secrets :</strong> Changer régulièrement les clés API et secrets de session</li>
+                                <li><strong>Ne pas logger les secrets :</strong> Attention aux var_dump(), error_log() qui pourraient exposer les secrets</li>
+                                <li><strong>Chiffrement en transit :</strong> HTTPS obligatoire pour toutes les communications avec l'API</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Zone de réponse -->
+                        <div class="response-container">
+                            <div class="response-label">
+                                <i class="fas fa-pencil-alt"></i>
+                                Votre réponse détaillée
+                            </div>
+                            <textarea 
+                                class="response-textarea" 
+                                id="response33"
+                                placeholder="Expliquez ici les bonnes pratiques pour gérer les fichiers de configuration sensibles...&#10;&#10;Incluez dans votre réponse :&#10;- L'emplacement sécurisé des fichiers de configuration&#10;- L'utilisation des fichiers .env et variables d'environnement&#10;- L'exclusion du contrôle de version (Git)&#10;- La protection côté serveur web (Apache/Nginx)&#10;- Les permissions fichiers Unix&#10;- La validation et la rotation des secrets&#10;- Les différences entre développement et production&#10;- Les méthodes de génération de secrets forts"
+                                oninput="updateCharCount(this, 'count33')"
+                            ></textarea>
+                            <div class="response-stats">
+                                <div class="char-count">
+                                    <i class="fas fa-align-left"></i>
+                                    <span id="count33">0</span> caractères
+                                </div>
+                                <button class="validation-btn" onclick="validateResponse(33)">
+                                    <i class="fas fa-check-circle"></i>
+                                    Valider ma réponse
+                                </button>
+                            </div>
+                            <div class="validation-result" id="result33"></div>
+                        </div>
+                        
+                        <!-- Structure de projet recommandée -->
+                        <div class="info-box">
+                            <div class="info-title">
+                                <i class="fas fa-folder-tree"></i>
+                                Structure de projet recommandée
+                            </div>
+                            <div class="code-example" style="margin-top: 1rem;">
+                                <div class="code-header">
+                                    <span><i class="fas fa-folder"></i> Arborescence sécurisée</span>
+                                    <button class="code-copy-btn" onclick="copyCode('codefolder33')">
+                                        <i class="fas fa-copy"></i> Copier
+                                    </button>
+                                </div>
+                                <pre><code id="codefolder33" class="language-bash">/var/www/mon-projet/
+│
+├── .env                    # ❌ JAMAIS accessible via HTTP
+├── .env.example            # ✅ Modèle versionné
+├── .gitignore              # ✅ Exclut .env et secrets
+├── composer.json           # Dépendances PHP
+│
+├── config/                 # ❌ Configuration (hors web root)
+│   ├── database.php
+│   ├── app.php
+│   └── security.php
+│
+├── src/                    # Code source de l'application
+│   ├── Controllers/
+│   ├── Models/
+│   └── Services/
+│
+├── public/                 # ✅ SEUL dossier accessible via HTTP
+│   ├── index.php           # Point d'entrée unique
+│   ├── .htaccess           # Protection Apache
+│   ├── css/
+│   ├── js/
+│   └── images/
+│
+├── logs/                   # ❌ Logs (hors web root)
+│   └── app.log
+│
+└── vendor/                 # ❌ Dépendances Composer (hors web root)
+
+# Configuration Apache VirtualHost
+# DocumentRoot pointe vers /var/www/mon-projet/public/
+# Tout le reste est inaccessible via HTTP</code></pre>
+                            </div>
+                        </div>
+                        
+                        <!-- Avertissements -->
+                        <div class="warning-box">
+                            <div class="warning-title">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                Erreurs graves à éviter absolument
+                            </div>
+                            <ul>
+                                <li><strong>Secrets dans le code source :</strong> Ne JAMAIS hardcoder les identifiants BDD ou clés API directement dans le code</li>
+                                <li><strong>Fichiers .env versionnés :</strong> Ne JAMAIS commit le fichier .env dans Git</li>
+                                <li><strong>.env dans le web root :</strong> Le fichier .env doit être inaccessible via HTTP</li>
+                                <li><strong>Pas de .htaccess de protection :</strong> Permettre l'accès HTTP aux fichiers de configuration</li>
+                                <li><strong>Permissions fichiers faibles :</strong> chmod 777 ou 666 sur les fichiers de configuration</li>
+                                <li><strong>Secrets par défaut :</strong> Utiliser "password", "secret", "admin" comme valeurs</li>
+                                <li><strong>Même secrets dev/prod :</strong> Réutiliser les mêmes clés en développement et production</li>
+                                <li><strong>Logs verbeux :</strong> Logger les mots de passe ou clés API dans les fichiers de log</li>
+                                <li><strong>var_dump() en production :</strong> Afficher les variables de configuration dans les pages d'erreur</li>
+                                <li><strong>Pas de validation :</strong> Ne pas vérifier la présence des variables au démarrage de l'application</li>
+                                <li><strong>Commits accidentels :</strong> Oublier de supprimer l'historique Git après un commit de .env</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Commandes utiles -->
+                        <div class="info-box">
+                            <div class="info-title">
+                                <i class="fas fa-terminal"></i>
+                                Commandes utiles
+                            </div>
+                            <div class="code-example" style="margin-top: 1rem;">
+                                <div class="code-header">
+                                    <span><i class="fas fa-terminal"></i> Commandes Bash</span>
+                                    <button class="code-copy-btn" onclick="copyCode('codecmd33')">
+                                        <i class="fas fa-copy"></i> Copier
+                                    </button>
+                                </div>
+                                <pre><code id="codecmd33" class="language-bash"># Générer un secret aléatoire sécurisé (64 caractères)
+php -r "echo bin2hex(random_bytes(32));"
+
+# Ou avec OpenSSL
+openssl rand -hex 32
+
+# Définir les permissions correctes sur .env (lecture seule propriétaire)
+chmod 600 .env
+
+# Vérifier les permissions
+ls -la .env
+
+# Nettoyer l'historique Git si .env a été committé par erreur
+git filter-branch --force --index-filter \
+  "git rm --cached --ignore-unmatch .env" \
+  --prune-empty --tag-name-filter cat -- --all
+
+# Forcer la suppression dans tous les commits
+git push origin --force --all
+
+# Vérifier que .env n'est pas dans Git
+git ls-files | grep .env
+
+# Créer le fichier .env.example à partir du .env
+cp .env .env.example
+# Puis remplacer les valeurs sensibles par des exemples</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- PROGRESSION -->
+                <div class="tab-pane fade" id="progress" role="tabpanel">
+                    <div class="progress-section">
+                        <div class="progress-header">
+                            <h4>Votre progression</h4>
+                            <div class="progress-percentage" id="progressPercentage">0%</div>
+                        </div>
+                        <div class="progress-custom">
+                            <div class="progress-bar-custom" id="progressBar" style="width: 0%"></div>
+                        </div>
+                        <div class="progress-details">
+                            <span><span id="answeredCount">0</span> / 3 questions répondues</span>
+                            <span id="progressMessage">Commencez par répondre aux questions</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Résumé des réponses -->
+                    <div class="question-section">
+                        <h4 style="margin-bottom: 1.5rem; font-size: 1.3rem;">
+                            <i class="fas fa-clipboard-check"></i>
+                            Résumé de vos réponses
+                        </h4>
+                        
+                        <div class="accordion" id="summaryAccordion">
+                            <!-- Question 31 -->
+                            <div class="accordion-item" style="border: 2px solid var(--border-light); border-radius: 12px; margin-bottom: 1rem; overflow: hidden;">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse31">
+                                        <i class="fas fa-key" style="margin-right: 0.75rem; color: var(--primary-blue);"></i>
+                                        Question 31 - Hachage de mots de passe
+                                        <span id="badge31" class="ms-auto badge bg-secondary">Non répondu</span>
+                                    </button>
+                                </h2>
+                                <div id="collapse31" class="accordion-collapse collapse" data-bs-parent="#summaryAccordion">
+                                    <div class="accordion-body">
+                                        <div id="summary31" style="padding: 1rem; background: var(--bg-light); border-radius: 8px; font-size: 0.9rem; line-height: 1.6;">
+                                            Aucune réponse pour le moment.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Question 32 -->
+                            <div class="accordion-item" style="border: 2px solid var(--border-light); border-radius: 12px; margin-bottom: 1rem; overflow: hidden;">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse32">
+                                        <i class="fas fa-user-lock" style="margin-right: 0.75rem; color: var(--primary-blue);"></i>
+                                        Question 32 - Système d'authentification
+                                        <span id="badge32" class="ms-auto badge bg-secondary">Non répondu</span>
+                                    </button>
+                                </h2>
+                                <div id="collapse32" class="accordion-collapse collapse" data-bs-parent="#summaryAccordion">
+                                    <div class="accordion-body">
+                                        <div id="summary32" style="padding: 1rem; background: var(--bg-light); border-radius: 8px; font-size: 0.9rem; line-height: 1.6;">
+                                            Aucune réponse pour le moment.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Question 33 -->
+                            <div class="accordion-item" style="border: 2px solid var(--border-light); border-radius: 12px; overflow: hidden;">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse33">
+                                        <i class="fas fa-cog" style="margin-right: 0.75rem; color: var(--primary-blue);"></i>
+                                        Question 33 - Fichiers de configuration
+                                        <span id="badge33" class="ms-auto badge bg-secondary">Non répondu</span>
+                                    </button>
+                                </h2>
+                                <div id="collapse33" class="accordion-collapse collapse" data-bs-parent="#summaryAccordion">
+                                    <div class="accordion-body">
+                                        <div id="summary33" style="padding: 1rem; background: var(--bg-light); border-radius: 8px; font-size: 0.9rem; line-height: 1.6;">
+                                            Aucune réponse pour le moment.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- FOOTER -->
+            <div class="footer">
+                <div class="footer-actions">
+                    <button class="btn-action btn-primary-action" onclick="saveResponses()">
+                        <i class="fas fa-save"></i>
+                        Sauvegarder mes réponses
+                    </button>
+                    <button class="btn-action btn-secondary-action" onclick="exportResponses()">
+                        <i class="fas fa-file-export"></i>
+                        Exporter en PDF
+                    </button>
+                    <button class="btn-action btn-secondary-action" onclick="printResponses()">
+                        <i class="fas fa-print"></i>
+                        Imprimer
+                    </button>
+                </div>
+                
+                <div class="footer-info">
+                    <p><strong>MODE 83 - Titre Professionnel DWWM 2025</strong></p>
+                    <p>CCP2 : Concevoir et développer une application sécurisée organisée en couches</p>
+                    <p style="margin-top: 1rem; font-size: 0.8rem; opacity: 0.8;">
+                        Document pédagogique - Questions jury de validation - Session 2025
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Prism.js pour coloration syntaxique -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+    
+    <!-- JavaScript personnalisé -->
+    <script>
+        // ========================================
+        // GESTION DES RÉPONSES
+        // ========================================
+        
+        // Stockage des réponses en localStorage
+        const responses = {
+            31: localStorage.getItem('response31') || '',
+            32: localStorage.getItem('response32') || '',
+            33: localStorage.getItem('response33') || ''
+        };
+        
+        // Charger les réponses sauvegardées
+        window.addEventListener('DOMContentLoaded', function() {
+            Object.keys(responses).forEach(num => {
+                const textarea = document.getElementById(`response${num}`);
+                if (textarea && responses[num]) {
+                    textarea.value = responses[num];
+                    updateCharCount(textarea, `count${num}`);
+                    updateSummary(num, responses[num]);
+                }
+            });
+            updateProgress();
+        });
+        
+        // ========================================
+        // COMPTEUR DE CARACTÈRES
+        // ========================================
+        function updateCharCount(textarea, countId) {
+            const count = textarea.value.length;
+            const countElement = document.getElementById(countId);
+            countElement.textContent = count;
+            
+            // Sauvegarder automatiquement
+            const questionNum = textarea.id.replace('response', '');
+            responses[questionNum] = textarea.value;
+            localStorage.setItem(`response${questionNum}`, textarea.value);
+            
+            updateProgress();
+        }
+        
+        // ========================================
+        // VALIDATION DES RÉPONSES
+        // ========================================
+        function validateResponse(questionNum) {
+            const response = document.getElementById(`response${questionNum}`).value;
+            const resultDiv = document.getElementById(`result${questionNum}`);
+            
+            if (response.trim().length < 100) {
+                showValidationResult(resultDiv, 'incomplete', 0, 
+                    'Réponse insuffisante', 
+                    'Votre réponse doit contenir au moins 100 caractères pour être considérée comme complète.');
+                return;
+            }
+            
+            // Mots-clés attendus par question
+            const keywords = {
+                31: [
+                    'hash', 'hachage', 'password_hash', 'password_verify', 
+                    'bcrypt', 'salt', 'irréversible', 'sécurité', 
+                    'PASSWORD_DEFAULT', 'unique', 'force brute'
+                ],
+                32: [
+                    'session', 'authentification', 'inscription', 'connexion',
+                    'password_hash', 'password_verify', 'validation', 'PDO',
+                    'sécurité', 'brute force', 'timeout', 'hijacking',
+                    'fixation', 'régénération', 'HTTPS', 'logs'
+                ],
+                33: [
+                    '.env', 'configuration', 'variable', 'environnement',
+                    'gitignore', 'secret', 'sensible', 'sécurité',
+                    'web root', 'htaccess', 'permission', 'chmod',
+                    'getenv', 'production', 'développement'
+                ]
+            };
+            
+            // Vérifier la présence des mots-clés
+            const responseLC = response.toLowerCase();
+            const found = keywords[questionNum].filter(kw => 
+                responseLC.includes(kw.toLowerCase())
+            );
+            
+            const score = Math.round((found.length / keywords[questionNum].length) * 100);
+            const missing = keywords[questionNum].filter(kw => 
+                !responseLC.includes(kw.toLowerCase())
+            );
+            
+            let status, title, message;
+            if (score >= 80) {
+                status = 'success';
+                title = 'Excellente réponse !';
+                message = 'Vous avez couvert la plupart des points essentiels attendus par le jury.';
+            } else if (score >= 50) {
+                status = 'partial';
+                title = 'Bonne réponse, à compléter';
+                message = 'Votre réponse est correcte mais pourrait être enrichie avec les points manquants ci-dessous.';
+            } else {
+                status = 'incomplete';
+                title = 'Réponse incomplète';
+                message = 'Votre réponse manque de plusieurs points essentiels. Consultez les points clés ci-dessus.';
+            }
+            
+            showValidationResult(resultDiv, status, score, title, message, missing);
+            updateSummary(questionNum, response, score, status);
+        }
+        
+        function showValidationResult(div, status, score, title, message, missing = []) {
+            div.className = `validation-result ${status}`;
+            
+            let html = `
+                <div class="validation-score">
+                    <div class="score-circle">${score}%</div>
+                    <div class="score-details">
+                        <h4>${title}</h4>
+                        <p>${message}</p>
+                    </div>
+                </div>
+            `;
+            
+            if (missing.length > 0 && status !== 'success') {
+                html += `
+                    <div class="missing-keywords">
+                        <h5>Mots-clés manquants à intégrer :</h5>
+                        <div>
+                            ${missing.map(kw => `<span class="keyword-badge">${kw}</span>`).join('')}
+                        </div>
+                    </div>
+                `;
+            }
+            
+            div.innerHTML = html;
+            div.style.display = 'block';
+        }
+        
+        // ========================================
+        // MISE À JOUR DE LA PROGRESSION
+        // ========================================
+        function updateProgress() {
+            const total = 3;
+            let answered = 0;
+            
+            Object.keys(responses).forEach(num => {
+                if (responses[num] && responses[num].trim().length >= 100) {
+                    answered++;
+                }
+            });
+            
+            const percentage = Math.round((answered / total) * 100);
+            
+            document.getElementById('progressPercentage').textContent = percentage + '%';
+            document.getElementById('progressBar').style.width = percentage + '%';
+            document.getElementById('answeredCount').textContent = answered;
+            
+            const messageEl = document.getElementById('progressMessage');
+            if (percentage === 100) {
+                messageEl.textContent = 'Toutes les questions ont été répondues ! ✓';
+                messageEl.style.color = 'var(--success-green)';
+                messageEl.style.fontWeight = '600';
+            } else if (percentage >= 50) {
+                messageEl.textContent = 'Vous progressez bien, continuez !';
+                messageEl.style.color = 'var(--primary-blue)';
+            } else {
+                messageEl.textContent = 'Commencez par répondre aux questions';
+                messageEl.style.color = 'var(--text-gray)';
+            }
+        }
+        
+        // ========================================
+        // MISE À JOUR DU RÉSUMÉ
+        // ========================================
+        function updateSummary(questionNum, response, score = null, status = null) {
+            const summaryDiv = document.getElementById(`summary${questionNum}`);
+            const badgeEl = document.getElementById(`badge${questionNum}`);
+            
+            if (response && response.trim().length > 0) {
+                const preview = response.substring(0, 300) + (response.length > 300 ? '...' : '');
+                summaryDiv.innerHTML = `
+                    <p style="margin-bottom: 1rem;">${preview.replace(/\n/g, '<br>')}</p>
+                    <p style="font-size: 0.85rem; color: var(--text-gray);">
+                        <strong>Longueur :</strong> ${response.length} caractères
+                    </p>
+                `;
+                
+                if (score !== null) {
+                    badgeEl.className = `ms-auto badge ${status === 'success' ? 'bg-success' : status === 'partial' ? 'bg-warning' : 'bg-danger'}`;
+                    badgeEl.textContent = `${score}%`;
+                } else {
+                    badgeEl.className = 'ms-auto badge bg-info';
+                    badgeEl.textContent = 'Répondu';
+                }
+            } else {
+                summaryDiv.textContent = 'Aucune réponse pour le moment.';
+                badgeEl.className = 'ms-auto badge bg-secondary';
+                badgeEl.textContent = 'Non répondu';
+            }
+        }
+        
+        // ========================================
+        // COPIE DU CODE
+        // ========================================
+        function copyCode(codeId) {
+            const code = document.getElementById(codeId).textContent;
+            navigator.clipboard.writeText(code).then(() => {
+                // Animation de confirmation
+                const btn = event.target.closest('.code-copy-btn');
+                const originalContent = btn.innerHTML;
+                btn.innerHTML = '<i class="fas fa-check"></i> Copié !';
+                btn.style.background = 'rgba(16, 185, 129, 0.2)';
+                btn.style.borderColor = 'rgba(16, 185, 129, 0.4)';
+                
+                setTimeout(() => {
+                    btn.innerHTML = originalContent;
+                    btn.style.background = '';
+                    btn.style.borderColor = '';
+                }, 2000);
+            });
+        }
+        
+        // ========================================
+        // SAUVEGARDE DES RÉPONSES
+        // ========================================
+        function saveResponses() {
+            // Les réponses sont déjà sauvegardées automatiquement dans localStorage
+            // Cette fonction pourrait envoyer les données à un serveur
+            
+            // Animation de confirmation
+            const btn = event.target.closest('.btn-action');
+            const originalContent = btn.innerHTML;
+            btn.innerHTML = '<i class="fas fa-check-circle"></i> Sauvegardé !';
+            btn.style.background = 'linear-gradient(135deg, #10b981 0%, #34d399 100%)';
+            
+            setTimeout(() => {
+                btn.innerHTML = originalContent;
+                btn.style.background = '';
+            }, 2000);
+        }
+        
+        // ========================================
+        // EXPORT PDF
+        // ========================================
+        function exportResponses() {
+            alert('Fonctionnalité d\'export PDF à implémenter.\nVous pouvez utiliser la fonction d\'impression du navigateur en attendant.');
+        }
+        
+        // ========================================
+        // IMPRESSION
+        // ========================================
+        function printResponses() {
+            window.print();
+        }
+    </script>
+</body>
+</html>
